@@ -1,57 +1,228 @@
-# DharoHive Coding Rules
+# Coding Standards
 
 ## Overview
 
-<!-- TODO: Purpose of this document and how to use it -->
+This document defines the development standards followed throughout the DharoHive project.
 
-## General Principles
+Every contributor should follow these rules to maintain consistency, readability, and scalability.
 
-<!-- TODO: Core coding philosophy for the project -->
+---
 
-## JavaScript / TypeScript
+# General Rules
 
-<!-- TODO: Language-specific conventions -->
+- Write clean and readable code.
+- Keep files small and focused.
+- Avoid duplicate code.
+- Prefer reusable components.
+- Follow feature-based architecture.
 
-## React (Client)
+---
 
-<!-- TODO: Component structure, hooks, and patterns -->
+# React Standards
 
-## Node.js / Express (Server)
+## Components
 
-<!-- TODO: Route handlers, middleware, and service patterns -->
+- One component = One responsibility.
+- Components use PascalCase.
 
-## MongoDB / Mongoose
+Example
 
-<!-- TODO: Model and query conventions -->
+GalleryCard.jsx
 
-## File Organization
+ArtifactPanel.jsx
 
-<!-- TODO: Where code belongs and import order -->
+MuseumNavbar.jsx
 
-## Naming Conventions
+---
 
-<!-- TODO: Variables, functions, classes, and files -->
+## Hooks
 
-## Error Handling
+Hooks use camelCase.
 
-<!-- TODO: How errors are thrown, caught, and logged -->
+Examples
 
-## Logging
+useAuth.js
 
-<!-- TODO: Log levels and formatting -->
+useGallery.js
 
-## Testing
+useAudio.js
 
-<!-- TODO: Test structure, coverage expectations, and tools -->
+---
 
-## Git Workflow
+## Variables
 
-<!-- TODO: Branching, commits, and pull request standards -->
+Use camelCase.
 
-## Code Review Checklist
+Example
 
-<!-- TODO: Items reviewers should verify -->
+galleryName
 
-## Linting & Formatting
+artifactData
 
-<!-- TODO: ESLint, Prettier, and related tooling -->
+currentUser
+
+---
+
+## Constants
+
+Use UPPER_SNAKE_CASE.
+
+Example
+
+MAX_UPLOAD_SIZE
+
+API_BASE_URL
+
+DEFAULT_GALLERY
+
+---
+
+# Backend Standards
+
+## Routes
+
+Routes only receive requests.
+
+Business logic should never exist inside route files.
+
+---
+
+## Controllers
+
+Controllers handle:
+
+- Request validation
+- Calling services
+- Returning responses
+
+---
+
+## Services
+
+Services contain:
+
+- Business logic
+- Database operations
+- Processing
+
+---
+
+## Models
+
+Models define MongoDB schemas only.
+
+---
+
+# API Standards
+
+- Use REST principles.
+- Return consistent JSON.
+- Handle errors gracefully.
+- Use HTTP status codes correctly.
+
+---
+
+# Folder Rules
+
+Every feature has its own folder.
+
+Avoid dumping unrelated files into shared folders.
+
+---
+
+# Three.js Rules
+
+- Dispose unused geometries.
+- Dispose unused materials.
+- Dispose unused textures.
+- Load only required assets.
+- Use lazy loading for galleries.
+
+---
+
+# Performance Rules
+
+- Lazy load React pages.
+- Lazy load gallery scenes.
+- Compress textures.
+- Optimize GLB models.
+- Minimize re-renders.
+
+---
+
+# Git Rules
+
+- One feature per commit.
+- Write meaningful commit messages.
+- Push only working code.
+- Never commit secrets or environment variables.
+
+---
+
+# Documentation Rules
+
+Every major feature should include:
+
+- Purpose
+- Dependencies
+- Related API
+- Future improvements
+
+---
+
+# Naming Conventions
+
+Components
+
+PascalCase
+
+GalleryScene.jsx
+
+ArtifactCard.jsx
+
+Hooks
+
+camelCase
+
+useGallery.js
+
+useUser.js
+
+Folders
+
+lowercase
+
+gallery
+
+artifact
+
+authentication
+
+Files
+
+Use descriptive names.
+
+Avoid abbreviations unless widely understood.
+
+---
+
+# Error Handling
+
+- Never ignore errors.
+- Display user-friendly messages.
+- Log useful debugging information during development.
+- Prevent application crashes whenever possible.
+
+---
+
+# Project Philosophy
+
+DharoHive prioritizes:
+
+1. Clean Architecture
+2. Premium User Experience
+3. Smooth Performance
+4. Maintainable Code
+5. Scalable Design
+
+Every implementation decision should support these principles.

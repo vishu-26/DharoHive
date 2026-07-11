@@ -1,43 +1,73 @@
-# DharoHive Database
+# DharoHive Database Design
 
-## Overview
+## Database Overview
 
-<!-- TODO: Database choice and general data strategy -->
+DharoHive uses MongoDB as its primary database.
 
-## Connection & Configuration
+The database stores all persistent information required by the application, including users, museum galleries, artifacts, user interactions, and administrative data.
 
-<!-- TODO: Connection setup and environment variables -->
+The database is designed with the following objectives:
 
-## Collections / Models
+- Scalability
+- Maintainability
+- Fast querying
+- Easy expansion
+- Secure data storage
 
-### Collection Name
+Every major feature of the application has its own logical collection.
 
-<!-- TODO: Purpose and key fields -->
+Collections remain independent but are connected using document references where appropriate.
 
-### Collection Name
+This approach allows future expansion without redesigning the database.
 
-<!-- TODO: Purpose and key fields -->
+---
 
-## Relationships
+# Database Collections
 
-<!-- TODO: How entities relate to one another -->
+DharoHive is divided into the following primary collections:
 
-## Indexes
+## Users
 
-<!-- TODO: Index strategy and rationale -->
+Stores user accounts, authentication details, profile information, and roles.
 
-## Validation Rules
+---
 
-<!-- TODO: Schema validation and constraints -->
+## Galleries
 
-## Migrations & Seeding
+Stores information about each museum gallery including title, description, banner, thumbnail, and visibility status.
 
-<!-- TODO: Migration approach and seed data strategy -->
+---
 
-## Backup & Recovery
+## Artifacts
 
-<!-- TODO: Backup policy and recovery procedures -->
+Stores detailed information for every museum artifact including its 3D model, images, audio guide, category, and gallery reference.
 
-## Data Privacy
+---
 
-<!-- TODO: PII handling and retention policies -->
+## Categories
+
+Stores reusable artifact categories that help organize exhibits across multiple galleries.
+
+---
+
+## Favorites
+
+Stores artifacts bookmarked by users for quick access.
+
+---
+
+## Visits
+
+Stores visitor analytics including visited galleries, viewed artifacts, session information, and timestamps.
+
+---
+
+## Reviews
+
+Stores ratings and user feedback for museum artifacts.
+
+---
+
+## Settings
+
+Stores application-wide configuration including featured gallery, homepage content, theme settings, and future museum options.

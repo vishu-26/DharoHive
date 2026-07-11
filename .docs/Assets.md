@@ -1,41 +1,184 @@
-# DharoHive Assets
+# Asset Management
 
 ## Overview
 
-<!-- TODO: Asset management strategy -->
+DharoHive uses a structured asset management strategy to ensure fast loading, clean organization, and easy scalability.
 
-## Directory Structure
+Assets are grouped by type and loaded only when required.
 
-<!-- TODO: Where static assets are stored -->
+---
+
+# Asset Categories
+
+## 3D Models
+
+Supported Formats
+
+- .glb (Primary)
+- .gltf (Optional)
+
+Storage Location
+
+client/public/assets/models/
+
+Purpose
+
+- Museum artifacts
+- Decorative objects
+- Environment objects
+
+---
 
 ## Images
 
-<!-- TODO: Image formats, naming, and optimization rules -->
+Supported Formats
+
+- .png
+- .jpg
+- .webp
+
+Storage Location
+
+client/public/assets/images/
+
+Purpose
+
+- Gallery banners
+- Artifact thumbnails
+- UI graphics
+
+---
+
+## Audio Guides
+
+Supported Formats
+
+- .mp3
+
+Storage Location
+
+client/public/assets/audio/
+
+Purpose
+
+- Artifact narration
+- Gallery ambience
+- UI sounds
+
+---
+
+## HDR Environment Maps
+
+Supported Formats
+
+- .hdr
+
+Storage Location
+
+client/public/assets/hdr/
+
+Purpose
+
+- Realistic scene lighting
+- Environment reflections
+
+---
+
+## Textures
+
+Supported Formats
+
+- .png
+- .jpg
+- .webp
+
+Storage Location
+
+client/public/assets/textures/
+
+Purpose
+
+- PBR materials
+- Surface details
+
+---
 
 ## Icons
 
-<!-- TODO: Icon library and usage guidelines -->
+Supported Formats
+
+- .svg
+
+Storage Location
+
+client/public/assets/icons/
+
+Purpose
+
+- Navigation
+- Buttons
+- Status indicators
+
+---
 
 ## Fonts
 
-<!-- TODO: Font files and loading strategy -->
+Storage Location
 
-## Brand Assets
+client/public/assets/fonts/
 
-<!-- TODO: Logos, favicons, and brand guidelines -->
+Purpose
 
-## Media Files
+- Typography
 
-<!-- TODO: Video, audio, or other media (if applicable) -->
+---
 
-## Optimization
+# Asset Loading Strategy
 
-<!-- TODO: Compression, lazy loading, and CDN usage -->
+DharoHive follows an on-demand loading strategy.
 
-## Licensing
+Assets are loaded only for the active gallery.
 
-<!-- TODO: Asset licensing and attribution requirements -->
+The loading process includes:
 
-## Naming Conventions
+1. Gallery Selection
+2. Asset Preloading
+3. Loading Progress
+4. Scene Initialization
+5. Enter Gallery
 
-<!-- TODO: File naming rules for assets -->
+Unused assets should be released from memory whenever possible after leaving a gallery.
+
+---
+
+# Optimization Guidelines
+
+- Prefer GLB over OBJ.
+- Compress textures before use.
+- Use WebP where supported.
+- Keep model polygon count optimized.
+- Avoid duplicate assets.
+- Reuse shared textures whenever possible.
+- Lazy load heavy assets.
+
+---
+
+# Asset Naming Convention
+
+Examples
+
+ancient-statue.glb
+
+gallery-banner.webp
+
+artifact-audio-001.mp3
+
+museum-night.hdr
+
+stone-wall.webp
+
+search-icon.svg
+
+Use lowercase with hyphens.
+
+Avoid spaces and special characters.

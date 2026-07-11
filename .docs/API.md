@@ -1,53 +1,99 @@
-# DharoHive API
+# DharoHive API Design
 
-## Overview
+## API Overview
 
-<!-- TODO: API purpose, base URL, and versioning strategy -->
+DharoHive follows a RESTful API architecture.
 
-## Authentication
+The backend exposes secure HTTP endpoints that allow the frontend to communicate with application services.
 
-<!-- TODO: Auth headers, tokens, and session handling -->
+All business logic remains on the server.
 
-## Conventions
+The frontend never communicates directly with the database.
 
-### Request Format
+Every request follows this flow:
 
-<!-- TODO: Content types, body structure -->
+Client
+→ API Route
+→ Controller
+→ Service
+→ Database
+→ Response
 
-### Response Format
+The API is organized into independent modules based on application features.
 
-<!-- TODO: Success and error response shapes -->
+Each module manages its own endpoints while following consistent request and response structures.
 
-### Status Codes
+The API is designed to support future expansion without breaking existing functionality.
 
-<!-- TODO: Standard HTTP status code usage -->
+---
 
-### Pagination
+# API Modules
 
-<!-- TODO: Pagination parameters and response structure -->
+The backend API is organized into independent feature modules.
 
-## Endpoints
+Each module is responsible for a specific area of the application.
 
-### Resource Group
+## Authentication API
 
-<!-- TODO: Endpoint list with method, path, and brief description -->
+Responsible for:
 
-### Resource Group
+- User Registration
+- User Login
+- User Logout
+- Token Validation
 
-<!-- TODO: Endpoint list with method, path, and brief description -->
+---
 
-## Error Handling
+## Gallery API
 
-<!-- TODO: Error codes and messages -->
+Responsible for:
 
-## Rate Limiting
+- Gallery Information
+- Gallery Listing
+- Gallery Details
 
-<!-- TODO: Rate limit policy -->
+---
 
-## Webhooks / Real-time
+## Artifact API
 
-<!-- TODO: WebSocket or webhook endpoints (if applicable) -->
+Responsible for:
 
-## Testing
+- Artifact Information
+- Artifact Search
+- Artifact Details
 
-<!-- TODO: API testing approach and tools -->
+---
+
+## Category API
+
+Responsible for organizing artifacts into reusable categories.
+
+---
+
+## Favorites API
+
+Responsible for saving and retrieving bookmarked artifacts.
+
+---
+
+## Profile API
+
+Responsible for user profile management.
+
+---
+
+## Admin API
+
+Responsible for museum administration including galleries, artifacts, users, and settings.
+
+---
+
+## Analytics API
+
+Responsible for collecting visitor statistics and museum usage information.
+
+---
+
+## Search API
+
+Responsible for searching galleries and artifacts.
