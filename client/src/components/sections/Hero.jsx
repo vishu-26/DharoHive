@@ -5,20 +5,16 @@ import SectionTitle from '../ui/SectionTitle';
 import GlassCard from '../ui/GlassCard';
 
 /**
- * Premium Hero Section for DharoHive.
- * Combines Container, SectionTitle, Button, and GlassCard components.
- * Structured for desktop with a split column layout: text/actions/stats on left, 3D Canvas wrapper on right.
+ * Hero section for DharoHive with the updated blue-cyan visual language.
  */
 const Hero = () => {
   return (
-    <section className="relative overflow-hidden bg-[#0B0F14] py-20 lg:py-32 flex items-center min-h-[calc(100vh-4rem)]">
-      {/* Background ambient lighting effects */}
-      <div className="absolute top-1/4 left-1/4 -z-10 h-[400px] w-[400px] rounded-full bg-[#D4AF37]/5 blur-[120px] pointer-events-none" />
-      <div className="absolute bottom-1/4 right-1/4 -z-10 h-[500px] w-[500px] rounded-full bg-[#D4AF37]/3 blur-[150px] pointer-events-none" />
+    <section className="relative overflow-hidden bg-[#0B1020] py-20 lg:py-32 flex items-center min-h-[calc(100vh-4rem)]">
+      <div className="absolute top-1/4 left-1/4 -z-10 h-[400px] w-[400px] rounded-full bg-[#3B82F6]/12 blur-[120px] pointer-events-none" />
+      <div className="absolute bottom-1/4 right-1/4 -z-10 h-[500px] w-[500px] rounded-full bg-[#06B6D4]/10 blur-[150px] pointer-events-none" />
 
       <Container>
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
-          {/* Left Column: Heading, Subtitle, CTA buttons, Statistics */}
           <div className="lg:col-span-7 flex flex-col justify-center">
             <SectionTitle
               title="Walk Through History | Not Just Read It."
@@ -27,7 +23,6 @@ const Hero = () => {
               className="max-w-2xl"
             />
 
-            {/* CTA Buttons */}
             <div className="flex flex-wrap gap-4 mt-8 sm:mt-10">
               <Button variant="primary" size="lg">
                 Start Museum Tour
@@ -38,52 +33,41 @@ const Hero = () => {
               </Button>
             </div>
 
-            {/* Statistics Section */}
-            <div className="grid grid-cols-3 gap-6 pt-12 mt-12 border-t border-white/[0.06] max-w-lg">
+            <div className="grid grid-cols-3 gap-6 pt-12 mt-12 border-t border-[#3B82F6]/10 max-w-lg">
               <div className="flex flex-col gap-1">
-                <span className="font-cinzel font-serif text-2xl sm:text-3xl font-bold text-[#D4AF37]">50+</span>
-                <span className="text-xs text-[#94A3B8] uppercase tracking-wider font-sans">Artifacts</span>
+                <span className="font-display-cinzel text-2xl sm:text-3xl font-bold text-[#3B82F6]">50+</span>
+                <span className="text-xs text-[#94A3B8] uppercase tracking-wider font-body-inter">Artifacts</span>
               </div>
               <div className="flex flex-col gap-1">
-                <span className="font-cinzel font-serif text-2xl sm:text-3xl font-bold text-[#D4AF37]">12+</span>
-                <span className="text-xs text-[#94A3B8] uppercase tracking-wider font-sans">Galleries</span>
+                <span className="font-display-cinzel text-2xl sm:text-3xl font-bold text-[#3B82F6]">12+</span>
+                <span className="text-xs text-[#94A3B8] uppercase tracking-wider font-body-inter">Galleries</span>
               </div>
               <div className="flex flex-col gap-1">
-                <span className="font-cinzel font-serif text-2xl sm:text-3xl font-bold text-[#D4AF37]">WebXR</span>
-                <span className="text-xs text-[#94A3B8] uppercase tracking-wider font-sans">AR Ready</span>
+                <span className="font-display-cinzel text-2xl sm:text-3xl font-bold text-[#3B82F6]">WebXR</span>
+                <span className="text-xs text-[#94A3B8] uppercase tracking-wider font-body-inter">AR Ready</span>
               </div>
             </div>
           </div>
 
-          {/* Right Column: GlassCard placeholder for 3D Viewport */}
           <div className="lg:col-span-5 w-full flex items-center justify-center">
             <GlassCard className="aspect-[4/3] w-full flex flex-col items-center justify-center relative overflow-hidden group p-8">
-              {/* Ambient radial lighting in the card */}
-              <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(212,175,55,0.06),transparent_65%)] pointer-events-none" />
-
-              {/* Decorative 3D grid alignment background */}
+              <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(59,130,246,0.12),transparent_65%)] pointer-events-none" />
               <div className="absolute inset-0 bg-[linear-gradient(to_right,rgba(255,255,255,0.01)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,255,255,0.01)_1px,transparent_1px)] bg-[size:24px_24px] pointer-events-none" />
-              
-              {/* 3D Orb/Gyroscope Animation Placeholder */}
+
               <div className="relative w-28 h-28 mb-8 flex items-center justify-center">
-                {/* Outer Ring */}
-                <div className="absolute w-full h-full rounded-full border border-[#D4AF37]/20 animate-[spin_8s_linear_infinite]" />
-                {/* Middle Ring */}
-                <div className="absolute w-[80%] h-[80%] rounded-full border border-dashed border-[#D4AF37]/40 animate-[spin_6s_linear_infinite_reverse]" />
-                {/* Inner Ring */}
-                <div className="absolute w-[60%] h-[60%] rounded-full border border-[#D4AF37]/60 animate-[spin_4s_linear_infinite]" />
-                {/* Core */}
-                <div className="w-5 h-5 rounded-full bg-[#D4AF37] shadow-[0_0_20px_#D4AF37] transition-all duration-300 group-hover:scale-125" />
+                <div className="absolute w-full h-full rounded-full border border-[#3B82F6]/20 animate-[spin_8s_linear_infinite]" />
+                <div className="absolute w-[80%] h-[80%] rounded-full border border-dashed border-[#06B6D4]/40 animate-[spin_6s_linear_infinite_reverse]" />
+                <div className="absolute w-[60%] h-[60%] rounded-full border border-[#3B82F6]/60 animate-[spin_4s_linear_infinite]" />
+                <div className="w-5 h-5 rounded-full bg-[#3B82F6] shadow-[0_0_20px_#3B82F6] transition-all duration-300 group-hover:scale-125" />
               </div>
 
-              {/* 3D Museum Preview Text */}
-              <h3 className="font-cinzel font-serif text-lg sm:text-xl font-bold tracking-widest text-[#D4AF37] uppercase text-center group-hover:text-[#E6C45A] transition-colors duration-300">
+              <h3 className="font-display-cinzel text-lg sm:text-xl font-bold tracking-widest text-[#3B82F6] uppercase text-center group-hover:text-[#06B6D4] transition-colors duration-300">
                 Interactive Museum Preview
               </h3>
-              <p className="text-xs text-[#94A3B8] mt-2 font-sans tracking-wider uppercase text-center">
-                  React Three Fiber Canvas
-
-                  (3D Scene Coming Soon)              
+              <p className="text-xs text-[#94A3B8] mt-2 font-body-inter tracking-wider uppercase text-center">
+                React Three Fiber Canvas
+                <br />
+                (3D Scene Coming Soon)
               </p>
             </GlassCard>
           </div>

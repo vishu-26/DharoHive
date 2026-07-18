@@ -2,7 +2,7 @@ import React from 'react';
 
 /**
  * SectionTitle component for standard page and section headers.
- * Uses font-cinzel and DharoHive Gold accenting.
+ * Uses the updated Cinzel/Inter pairing from the brand system.
  */
 const SectionTitle = ({
   title,
@@ -16,11 +16,11 @@ const SectionTitle = ({
 
   return (
     <div className={`space-y-3 ${alignClasses} ${className}`} {...props}>
-      <h2 className="font-cinzel font-serif text-3xl sm:text-4xl lg:text-5xl font-bold tracking-wider text-[#D4AF37]">
+      <h2 className="font-display-cinzel text-3xl sm:text-4xl lg:text-5xl font-bold tracking-wider text-[#3B82F6]">
         {title}
       </h2>
       {subtitle && (
-        <p className={`text-sm sm:text-base text-[#94A3B8] max-w-2xl font-sans leading-relaxed ${subtitleAlignClasses}`}>
+        <p className={`text-sm sm:text-base text-[#94A3B8] max-w-2xl font-body-inter leading-relaxed ${subtitleAlignClasses}`}>
           {subtitle}
         </p>
       )}

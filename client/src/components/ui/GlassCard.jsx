@@ -2,17 +2,16 @@ import React from 'react';
 
 /**
  * Reusable GlassCard component.
- * Features a dark translucent background, backdrop blur, large rounded corners (20px),
- * subtle border, soft drop-shadow, and a smooth gold accent hover transition.
+ * Features a dark translucent surface, subtle border, and a blue-cyan accent hover transition.
  */
 const GlassCard = ({ children, className = '', ...props }) => {
   return (
     <div
       className={
-        `bg-[#1A2233]/40 backdrop-blur-md border border-white/[0.08] ` +
-        `rounded-[20px] shadow-[0_8px_32px_0_rgba(0,0,0,0.4)] ` +
+        `bg-[#151B2E]/75 backdrop-blur-md border border-[#3B82F6]/10 ` +
+        `rounded-[20px] shadow-[0_8px_32px_0_rgba(2,8,23,0.45)] ` +
         `transition-all duration-200 ease-in-out ` +
-        `hover:border-[#D4AF37]/35 hover:shadow-[0_12px_40px_rgba(212,175,55,0.06)] ` +
+        `hover:border-[#06B6D4]/35 hover:shadow-[0_12px_40px_rgba(6,182,212,0.12)] ` +
         `${className}`
       }
       {...props}

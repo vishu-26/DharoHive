@@ -1,1 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800&family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
 @import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  background-color: #0B1020;
+  color: #F8FAFC;
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-display-cinzel {
+  font-family: 'Cinzel', serif;
+}
+
+.font-display-cormorant {
+  font-family: 'Cormorant Garamond', serif;
+}
+
+.font-body-inter {
+  font-family: 'Inter', sans-serif;
+}
+
+.font-nav-manrope {
+  font-family: 'Manrope', sans-serif;
+}
+
+.font-button-manrope {
+  font-family: 'Manrope', sans-serif;
+}
