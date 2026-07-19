@@ -17,8 +17,8 @@ const Hero = () => {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
           <div className="lg:col-span-7 flex flex-col justify-center">
             <SectionTitle
-              title="Walk Through History | Not Just Read It."
-              subtitle="Step into a world of cultural heritage. Explore interactive 3D galleries, view highly detailed historical artifacts, and bring history to life with browser-based Augmented Reality."
+              title="Explore the Past | Experience the Future."
+              subtitle="Step inside beautifully crafted virtual museums where history comes alive through interactive 3D exhibitions, immersive storytelling, and next-generation WebXR experiences."
               align="left"
               className="max-w-2xl"
             />
